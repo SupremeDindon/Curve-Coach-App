@@ -1,0 +1,6 @@
+{
+  "name": "Curve Coach",
+  "description": "An interactive supply-and-demand practice tutor for first-year microeconomics students.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
